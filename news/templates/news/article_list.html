@@ -1,0 +1,24 @@
+{% extends "base.html" %} {% block content %}
+<div class="search-box">
+  <form method="get">
+    <input
+      type="text"
+      name="search"
+      placeholder="Поиск по заголовку..."
+      value="{{ request.GET.search }}"
+    />
+    <button type="submit">Найти</button>
+  </form>
+</div>
+
+{% for article in articles %}
+<div class="article">
+  <h2><a href="{{ article.get_absolute_url }}">{{ article.title }}</a></h2>
+  <p>
+    <em>Автор: {{ article.author.username }}</em> | {{
+    article.created_at|date:"d.m.Y H:i" }}
+  </p>
+</div>
+{% empty %}
+<p>Нет опубликованных новостей.</p>
+{% endfor %} {% endblock %}

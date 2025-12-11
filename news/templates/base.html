@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Новостной портал</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 20px;
+        background: #f9f9f9;
+      }
+      header {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      .article {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+      .search-box {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      .search-box input {
+        padding: 8px;
+        width: 300px;
+      }
+      footer {
+        text-align: center;
+        margin-top: 40px;
+        color: #666;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>📰 Новостной портал</h1>
+    </header>
+
+    <main>{% block content %}{% endblock %}</main>
+
+    <footer>
+      <p>&copy; 2025 Новостной портал</p>
+    </footer>
+  </body>
+</html>

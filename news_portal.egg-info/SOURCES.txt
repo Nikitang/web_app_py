@@ -1,0 +1,11 @@
+pyproject.toml
+news_portal/__init__.py
+news_portal/asgi.py
+news_portal/settings.py
+news_portal/urls.py
+news_portal/wsgi.py
+news_portal.egg-info/PKG-INFO
+news_portal.egg-info/SOURCES.txt
+news_portal.egg-info/dependency_links.txt
+news_portal.egg-info/requires.txt
+news_portal.egg-info/top_level.txt

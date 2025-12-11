@@ -1,0 +1,13 @@
+# pyproject.toml
+[project]
+name = "news-portal"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "django>=5.0,<6.0",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
